@@ -9,7 +9,7 @@ import WhatsAppButton from './components/WhatsAppButton'
 
 function App() {
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-ink">
+    <div className="relative min-h-screen overflow-x-hidden bg-white">
       <Navbar />
       <main>
         <Hero />

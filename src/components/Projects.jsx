@@ -11,8 +11,8 @@ const LOGOS = {
 }
 
 const ACCENTS = {
-  blue: { bg: 'from-blue-700/25 via-ink to-ink', glow: 'bg-blue-700/30' },
-  white: { bg: 'from-white/10 via-ink to-ink', glow: 'bg-white/15' },
+  blue: { bg: 'from-blue-950 via-ink to-ink', glow: 'bg-blue-700/40' },
+  white: { bg: 'from-slate-800 via-ink to-ink', glow: 'bg-white/15' },
 }
 
 function ProjectVisual({ project }) {
@@ -108,7 +108,7 @@ function ProjectVisual({ project }) {
 export default function Projects() {
   return (
     <section id="projects" className="relative py-24 sm:py-32">
-      <div className="pointer-events-none absolute inset-x-0 top-1/2 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-1/2 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
       <div className="section-shell">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -118,10 +118,10 @@ export default function Projects() {
           className="mx-auto max-w-2xl text-center"
         >
           <span className="eyebrow">Selected Work</span>
-          <h2 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          <h2 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
             Projects we've <span className="gradient-text">built</span>
           </h2>
-          <p className="mt-4 text-white/55">
+          <p className="mt-4 text-slate-600">
             A look at real products we've designed and developed end-to-end.
           </p>
         </motion.div>
@@ -139,7 +139,7 @@ export default function Projects() {
                 className={`card group overflow-hidden md:last:odd:col-span-2 md:last:odd:w-[calc(50%-1rem)] md:last:odd:justify-self-center`}
               >
                 <div
-                  className={`relative h-56 overflow-hidden border-b border-white/10 bg-gradient-to-br ${accent.bg}`}
+                  className={`relative h-56 overflow-hidden border-b border-slate-200 bg-gradient-to-br ${accent.bg}`}
                 >
                   <div
                     className={`absolute -right-10 -top-10 h-40 w-40 rounded-full blur-3xl transition-transform duration-500 group-hover:scale-110 ${accent.glow}`}
@@ -149,16 +149,16 @@ export default function Projects() {
 
                 <div className="p-8">
                   <div className="flex items-center gap-3">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white/5 ring-1 ring-white/10">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-slate-50 ring-1 ring-slate-200">
                       <img src={LOGOS[project.key]} alt={`${project.title} logo`} className="h-full w-full" />
                     </div>
                     <div>
-                      <h3 className="text-lg font-bold text-white">{project.title}</h3>
-                      <p className="text-xs font-medium text-white/45">{project.tagline}</p>
+                      <h3 className="text-lg font-bold text-ink">{project.title}</h3>
+                      <p className="text-xs font-medium text-slate-500">{project.tagline}</p>
                     </div>
                   </div>
 
-                  <p className="mt-4 text-sm leading-relaxed text-white/55">
+                  <p className="mt-4 text-sm leading-relaxed text-slate-600">
                     {project.description}
                   </p>
 
@@ -166,7 +166,7 @@ export default function Projects() {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-medium text-white/60"
+                        className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-medium text-slate-600"
                       >
                         {tag}
                       </span>

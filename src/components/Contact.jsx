@@ -50,10 +50,10 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
         >
           <span className="eyebrow">Contact</span>
-          <h2 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          <h2 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
             Let's build something <span className="gradient-text">great together</span>
           </h2>
-          <p className="mt-4 text-white/55 leading-relaxed">
+          <p className="mt-4 text-slate-600 leading-relaxed">
             Have a project in mind? Reach out and let's talk about how I can help bring
             it to life.
           </p>
@@ -69,28 +69,28 @@ export default function Contact() {
                 <FaWhatsapp size={20} />
               </span>
               <span>
-                <span className="block text-xs font-medium text-white/45">WhatsApp</span>
-                <span className="block text-sm font-semibold text-white">{SITE.whatsappDisplay}</span>
+                <span className="block text-xs font-medium text-slate-500">WhatsApp</span>
+                <span className="block text-sm font-semibold text-ink">{SITE.whatsappDisplay}</span>
               </span>
             </a>
 
             <a href={`mailto:${SITE.email}`} className="card flex items-center gap-4 p-4">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-700/25 text-blue-200">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700">
                 <FaEnvelope size={17} />
               </span>
               <span>
-                <span className="block text-xs font-medium text-white/45">Email</span>
-                <span className="block text-sm font-semibold text-white">{SITE.email}</span>
+                <span className="block text-xs font-medium text-slate-500">Email</span>
+                <span className="block text-sm font-semibold text-ink">{SITE.email}</span>
               </span>
             </a>
 
             <div className="card flex items-center gap-4 p-4">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-white">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700">
                 <FaLocationDot size={17} />
               </span>
               <span>
-                <span className="block text-xs font-medium text-white/45">Work Mode</span>
-                <span className="block text-sm font-semibold text-white">{SITE.location}</span>
+                <span className="block text-xs font-medium text-slate-500">Work Mode</span>
+                <span className="block text-sm font-semibold text-ink">{SITE.location}</span>
               </span>
             </div>
           </div>
@@ -106,7 +106,7 @@ export default function Contact() {
         >
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-white/45">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">
                 Name
               </label>
               <input
@@ -115,11 +115,11 @@ export default function Contact() {
                 value={form.name}
                 onChange={handleChange}
                 placeholder="Your name"
-                className="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/30 outline-none transition-colors focus:border-blue-400/50 focus:bg-white/[0.07]"
+                className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-ink placeholder-slate-400 outline-none transition-colors focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10 focus:bg-white"
               />
             </div>
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-white/45">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">
                 Email
               </label>
               <input
@@ -129,13 +129,13 @@ export default function Contact() {
                 value={form.email}
                 onChange={handleChange}
                 placeholder="you@email.com"
-                className="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/30 outline-none transition-colors focus:border-blue-400/50 focus:bg-white/[0.07]"
+                className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-ink placeholder-slate-400 outline-none transition-colors focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10 focus:bg-white"
               />
             </div>
           </div>
 
           <div>
-            <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-white/45">
+            <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">
               Message
             </label>
             <textarea
@@ -145,7 +145,7 @@ export default function Contact() {
               onChange={handleChange}
               rows={5}
               placeholder="Tell me about your project..."
-              className="w-full resize-none rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/30 outline-none transition-colors focus:border-blue-400/50 focus:bg-white/[0.07]"
+              className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-ink placeholder-slate-400 outline-none transition-colors focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10 focus:bg-white"
             />
           </div>
 
@@ -155,7 +155,7 @@ export default function Contact() {
           </button>
 
           {status === 'sent' && (
-            <p className="text-center text-sm font-medium text-white">
+            <p className="text-center text-sm font-medium text-ink">
               Message sent — I'll get back to you soon.
             </p>
           )}

@@ -18,7 +18,7 @@ export default function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-ink/80 backdrop-blur-lg border-b border-white/10 py-3' : 'bg-transparent py-5'
+        scrolled ? 'bg-white/85 backdrop-blur-lg border-b border-slate-200 py-3' : 'bg-transparent py-5'
       }`}
     >
       <div className="section-shell flex items-center justify-between">
@@ -26,8 +26,8 @@ export default function Navbar() {
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-700 p-1.5 shadow-glow transition-transform duration-300 group-hover:scale-105">
             <Logo className="h-full w-full" tone="onBlue" />
           </span>
-          <span className="text-lg font-extrabold tracking-tight text-white">
-            Hudi <span className="text-blue-300">Tech</span>
+          <span className="text-lg font-extrabold tracking-tight text-ink">
+            Hudi <span className="text-blue-700">Tech</span>
           </span>
         </a>
 
@@ -36,7 +36,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-white/70 transition-colors hover:text-white"
+              className="text-sm font-medium text-slate-600 transition-colors hover:text-blue-700"
             >
               {link.label}
             </a>
@@ -53,7 +53,7 @@ export default function Navbar() {
         </a>
 
         <button
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-ink md:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -68,7 +68,7 @@ export default function Navbar() {
             animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="overflow-hidden border-t border-white/10 bg-ink/95 backdrop-blur-lg md:hidden"
+            className="overflow-hidden border-t border-slate-200 bg-white/95 backdrop-blur-lg md:hidden"
           >
             <div className="flex flex-col gap-1 px-6 py-4">
               {NAV_LINKS.map((link) => (
@@ -76,7 +76,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="rounded-lg px-3 py-2.5 text-sm font-medium text-white/80 transition-colors hover:bg-white/5 hover:text-white"
+                  className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-blue-700"
                 >
                   {link.label}
                 </a>
