@@ -65,6 +65,15 @@ export const PROJECTS = [
     tags: ['React', 'Supabase', 'Automation', 'PWA'],
     accent: 'blue',
   },
+  {
+    key: 'mycashpay',
+    title: 'MyCash Pay',
+    tagline: 'SAHAL & EVC to MyCash transfer platform',
+    description:
+      'Customers pay with SAHAL or EVC and the money is sent to their MyCash wallet right away — with a control panel for customers, payments, transfers and agents, plus per-transfer and daily limits.',
+    tags: ['React', 'Supabase', 'Payments', 'PWA'],
+    accent: 'white',
+  },
 ]
 
 export const SKILLS = [
@@ -83,7 +92,7 @@ export const SKILLS = [
 
 export const STATS = [
   { label: 'Services Offered', value: '3' },
-  { label: 'Projects Built', value: '3+' },
+  { label: 'Projects Built', value: '4+' },
   { label: 'Core Stack', value: 'React' },
   { label: 'Backend', value: 'Supabase' },
 ]

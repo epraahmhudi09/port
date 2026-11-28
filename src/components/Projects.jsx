@@ -3,11 +3,13 @@ import { PROJECTS } from '../lib/content'
 import xisaabiyeLogo from '../assets/xisaabiye-logo.svg'
 import hudicrmLogo from '../assets/hudicrm-logo.svg'
 import ereseller from '../assets/ereseller-logo.png'
+import mycashpayLogo from '../assets/mycashpay-logo.png'
 
 const LOGOS = {
   xisaabiye: xisaabiyeLogo,
   hdcrm: hudicrmLogo,
   ereseller: ereseller,
+  mycashpay: mycashpayLogo,
 }
 
 const ACCENTS = {
@@ -30,6 +32,36 @@ function ProjectVisual({ project }) {
             { label: 'Stock', value: '84%', color: 'bg-blue-400' },
             { label: 'Sales Today', value: '72%', color: 'bg-blue-300' },
             { label: 'Dayn (Loan)', value: '45%', color: 'bg-white' },
+          ].map((row) => (
+            <div key={row.label}>
+              <div className="mb-1 flex justify-between text-[10px] text-white/50">
+                <span>{row.label}</span>
+                <span>{row.value}</span>
+              </div>
+              <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/10">
+                <div className={`h-full rounded-full ${row.color}`} style={{ width: row.value }} />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    )
+  }
+
+  if (project.key === 'mycashpay') {
+    return (
+      <div className="flex h-full w-full items-center justify-center p-8">
+        <div className="w-full max-w-[240px] space-y-2.5 rounded-2xl border border-white/10 bg-ink/60 p-4 shadow-inner">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-white">MC-Transfer</span>
+            <span className="rounded-full bg-blue-400/20 px-2 py-0.5 text-[9px] font-semibold text-blue-300">
+              LIVE
+            </span>
+          </div>
+          {[
+            { label: 'SAHAL → MyCash', value: '94%', color: 'bg-blue-400' },
+            { label: 'EVC → MyCash', value: '86%', color: 'bg-white' },
+            { label: 'Agents Active', value: '73%', color: 'bg-blue-300' },
           ].map((row) => (
             <div key={row.label}>
               <div className="mb-1 flex justify-between text-[10px] text-white/50">
