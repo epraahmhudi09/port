@@ -27,10 +27,10 @@ export default {
       },
       backgroundImage: {
         'grid-glow':
-          'radial-gradient(circle at 20% 20%, rgba(59,130,246,0.25), transparent 40%), radial-gradient(circle at 80% 0%, rgba(255,255,255,0.12), transparent 35%), radial-gradient(circle at 50% 100%, rgba(59,130,246,0.15), transparent 40%)',
+          'radial-gradient(circle at 20% 20%, rgba(29,78,216,0.32), transparent 40%), radial-gradient(circle at 80% 0%, rgba(96,165,250,0.12), transparent 35%), radial-gradient(circle at 50% 100%, rgba(29,78,216,0.18), transparent 40%)',
       },
       boxShadow: {
-        glow: '0 0 40px -10px rgba(59,130,246,0.55)',
+        glow: '0 0 40px -10px rgba(29,78,216,0.7)',
         'glow-white': '0 0 40px -10px rgba(255,255,255,0.4)',
       },
       animation: {

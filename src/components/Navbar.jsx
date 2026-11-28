@@ -22,12 +22,12 @@ export default function Navbar() {
       }`}
     >
       <div className="section-shell flex items-center justify-between">
-        <a href="#home" className="flex items-center gap-2 group">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center shadow-glow transition-transform duration-300 group-hover:scale-105">
-            <Logo className="h-full w-full" />
+        <a href="#home" className="flex items-center gap-2.5 group">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-700 p-1.5 shadow-glow transition-transform duration-300 group-hover:scale-105">
+            <Logo className="h-full w-full" tone="onBlue" />
           </span>
-          <span className="text-lg font-bold tracking-tight text-white">
-            Hudi<span className="text-white">.</span>
+          <span className="text-lg font-extrabold tracking-tight text-white">
+            Hudi <span className="text-blue-300">Tech</span>
           </span>
         </a>
 

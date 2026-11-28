@@ -11,7 +11,7 @@ const LOGOS = {
 }
 
 const ACCENTS = {
-  blue: { bg: 'from-blue-500/10 via-ink to-ink', glow: 'bg-blue-500/20' },
+  blue: { bg: 'from-blue-700/25 via-ink to-ink', glow: 'bg-blue-700/30' },
   white: { bg: 'from-white/10 via-ink to-ink', glow: 'bg-white/15' },
 }
 
@@ -119,10 +119,10 @@ export default function Projects() {
         >
           <span className="eyebrow">Selected Work</span>
           <h2 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-            Projects I've <span className="gradient-text">built</span>
+            Projects we've <span className="gradient-text">built</span>
           </h2>
           <p className="mt-4 text-white/55">
-            A look at real products I've designed and developed end-to-end.
+            A look at real products we've designed and developed end-to-end.
           </p>
         </motion.div>
 

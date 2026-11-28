@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { FaEnvelope, FaLocationDot, FaPaperPlane, FaWhatsapp } from 'react-icons/fa6'
-import { collection, addDoc, serverTimestamp } from 'firebase/firestore'
-import { db, isFirebaseConfigured } from '../lib/firebase'
+import { supabase, isSupabaseConfigured } from '../lib/supabase'
 import { SITE } from '../lib/content'
 
 const initialForm = { name: '', email: '', message: '' }
@@ -18,7 +17,7 @@ export default function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault()
 
-    if (!isFirebaseConfigured) {
+    if (!isSupabaseConfigured) {
       window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(
         `New message from ${form.name || 'website visitor'}`
       )}&body=${encodeURIComponent(`${form.message}\n\nFrom: ${form.name} (${form.email})`)}`
@@ -27,10 +26,12 @@ export default function Contact() {
 
     try {
       setStatus('sending')
-      await addDoc(collection(db, 'messages'), {
-        ...form,
-        createdAt: serverTimestamp(),
+      const { error } = await supabase.from('messages').insert({
+        name: form.name.trim(),
+        email: form.email.trim(),
+        message: form.message.trim(),
       })
+      if (error) throw error
       setStatus('sent')
       setForm(initialForm)
     } catch (err) {
@@ -74,7 +75,7 @@ export default function Contact() {
             </a>
 
             <a href={`mailto:${SITE.email}`} className="card flex items-center gap-4 p-4">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/15 text-blue-200">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-700/25 text-blue-200">
                 <FaEnvelope size={17} />
               </span>
               <span>
@@ -88,7 +89,7 @@ export default function Contact() {
                 <FaLocationDot size={17} />
               </span>
               <span>
-                <span className="block text-xs font-medium text-white/45">Location</span>
+                <span className="block text-xs font-medium text-white/45">Work Mode</span>
                 <span className="block text-sm font-semibold text-white">{SITE.location}</span>
               </span>
             </div>

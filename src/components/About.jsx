@@ -20,7 +20,7 @@ export default function About() {
             I'm {SITE.owner}, a fullstack developer focused on building web experiences
             that don't just look good — they work reliably and help businesses grow.
             I handle everything from interface design to backend architecture, using
-            React and Firebase to ship fast without cutting corners.
+            React with Supabase and Firebase to ship fast without cutting corners.
           </p>
           <p className="mt-4 text-white/60 leading-relaxed">
             Whether it's a marketing site, a custom system, or a full product, I care

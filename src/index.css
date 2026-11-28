@@ -11,7 +11,7 @@ body {
 }
 
 ::selection {
-  @apply bg-blue-500/40 text-white;
+  @apply bg-blue-700/60 text-white;
 }
 
 ::-webkit-scrollbar {
@@ -41,7 +41,16 @@ body {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 to-blue-600 px-6 py-3.5 text-sm font-semibold text-white shadow-glow transition-all duration-300 hover:shadow-glow-white hover:-translate-y-0.5 active:translate-y-0;
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-blue-700 px-6 py-3.5 text-sm font-semibold text-white shadow-glow transition-all duration-300 hover:bg-blue-600 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 80%);
   }
 
   .btn-secondary {

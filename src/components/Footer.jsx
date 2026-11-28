@@ -7,17 +7,17 @@ export default function Footer() {
     <footer className="relative border-t border-white/10 pb-28 pt-16 sm:pb-16">
       <div className="section-shell grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
         <div>
-          <a href="#home" className="flex items-center gap-2">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center">
-              <Logo className="h-full w-full" />
+          <a href="#home" className="flex items-center gap-2.5">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-700 p-1.5">
+              <Logo className="h-full w-full" tone="onBlue" />
             </span>
-            <span className="text-lg font-bold text-white">
-              Hudi<span className="text-white">.</span>
+            <span className="text-lg font-extrabold tracking-tight text-white">
+              Hudi <span className="text-blue-300">Tech</span>
             </span>
           </a>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
-            Fullstack developer building web development, web design and system
-            development solutions with React and Firebase.
+            Websites, apps and business systems built with React, Supabase and
+            Firebase. Build · Automate · Grow.
           </p>
         </div>
 
@@ -69,7 +69,7 @@ export default function Footer() {
 
       <div className="section-shell mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-white/35 sm:flex-row">
         <p>&copy; {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
-        <p>Built with React &amp; Firebase.</p>
+        <p>Built with React &amp; Supabase.</p>
       </div>
     </footer>
   )

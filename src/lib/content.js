@@ -1,11 +1,11 @@
 export const SITE = {
-  name: 'Hudi Portfolio',
+  name: 'Hudi Tech',
   owner: 'Epraahm Hudi',
   role: 'Fullstack Developer',
   whatsapp: '252907701253',
   whatsappDisplay: '+252 90 770 1253',
-  email: 'epraahmmohamet@gmail.com',
-  location: 'Galkacyo, Somalia',
+  email: 'huditechnology@gmail.com',
+  location: 'Online · Remote',
 }
 
 export const NAV_LINKS = [
@@ -20,8 +20,8 @@ export const SERVICES = [
   {
     title: 'Web Development',
     description:
-      'Fast, scalable and secure web apps built end-to-end — from React front ends to Firebase/Node back ends, APIs and databases.',
-    tags: ['React', 'Node.js', 'Firebase', 'REST APIs'],
+      'Fast, scalable and secure web apps built end-to-end — from React front ends to Supabase, Firebase and Node back ends, APIs and databases.',
+    tags: ['React', 'Node.js', 'Supabase', 'REST APIs'],
   },
   {
     title: 'Web Design',
@@ -70,6 +70,7 @@ export const PROJECTS = [
 export const SKILLS = [
   'React',
   'JavaScript',
+  'Supabase',
   'Firebase',
   'Node.js',
   'Tailwind CSS',
@@ -84,5 +85,5 @@ export const STATS = [
   { label: 'Services Offered', value: '3' },
   { label: 'Projects Built', value: '3+' },
   { label: 'Core Stack', value: 'React' },
-  { label: 'Backend', value: 'Firebase' },
+  { label: 'Backend', value: 'Supabase' },
 ]
